@@ -2,8 +2,9 @@ Welcome to the SERLER_production wiki!
 ### Purpose
 
 This project is a team project for Software development method(SDM) in Auckland University of Technology.
+Every team member can share technical information via this wiki.
 
-The aim of this assignment is to develop a software application as a vehicle to practice and reflect
+The aim of this project is to develop a software application as a vehicle to practice and reflect
 on methods and techniques related to team-based software development across the full
 development lifecycle. This problem-based approach motivates some of the learning expected in the
 course as well as applying some learned methods and tools. This includes project management and
