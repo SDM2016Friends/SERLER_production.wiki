@@ -1,0 +1,22 @@
+Welcome to the SERLER_production wiki!
+### Purpose
+
+This project is a team project for Software development method(SDM) in Auckland University of Technology.
+
+The aim of this assignment is to develop a software application as a vehicle to practice and reflect
+on methods and techniques related to team-based software development across the full
+development lifecycle. This problem-based approach motivates some of the learning expected in the
+course as well as applying some learned methods and tools. This includes project management and
+organizational methods as well as technical methods.
+In summary the aims are:
+
+* To gain experience in the full development lifecycle of software development from idea to
+implementation using Agile practices.
+* To gain an overview of the common practices and tools used in commercial Agile software
+development.
+* To understand some of the benefits and challenges of commercial Agile software
+development
+* To contribute to a research project for the Software Engineering Research Lab (SERL) at
+AUT
+
+
