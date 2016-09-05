@@ -18,3 +18,11 @@ Change filename, app/assets/stylesheets/application.css → app/assets/styleshee
      @import "bootstrap-sprockets";
      @import "bootstrap";
      @import "font-awesome"; 
+
+###Refereces
+* [bootstrap-rails](https://github.com/twbs/bootstrap-sass)
+* [Bootstrap](http://getbootstrap.com/)
+* [font-awesome-rails](https://github.com/bokmann/font-awesome-rails)
+* [Fontawesome](http://fontawesome.io/)
+
+
