@@ -8,3 +8,13 @@ Make new branch, BasicSearch under Sprint1 branch
     git checkout Sprint1
     git checkout -b BasicSearch Sprint1
 
+### Remove files in modified list
+If you do not want to update file to github,
+```
+new file:   ../.DS_Store
+new file:   screen1.PNG
+new file:   screen2.PNG
+```
+do not want update DS_Store
+
+`git reset HEAD ../.DS_Store`
