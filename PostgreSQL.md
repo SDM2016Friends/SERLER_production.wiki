@@ -10,7 +10,7 @@ where conrelid='papers'::regclass::oid;
 ### Disable/Enable constraints
 ```
 ALTER TABLE public.papers
-  OWNER TO chandler;
-alter table TableName nocheck CONSTRAINT ConstraintName
-alter table TableName check CONSTRAINT ConstraintName
+
+ALTER TABLE mytable DISABLE TRIGGER ALL
+ALTER TABLE mytable ENABLE TRIGGER ALL
 ```
