@@ -11,3 +11,6 @@ gem 'rails-controller-testing'
 ```
 
 [Install](https://github.com/rspec/rspec-rails)
+
+
+[Rspec Document](http://rspec.info/documentation/)
