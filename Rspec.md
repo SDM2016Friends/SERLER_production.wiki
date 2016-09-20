@@ -14,3 +14,8 @@ gem 'rails-controller-testing'
 
 
 [Rspec Document](http://rspec.info/documentation/)
+
+
+[capybara](https://github.com/jnicklas/capybara)
+
+[database_cleaner](https://github.com/DatabaseCleaner/database_cleaner)
