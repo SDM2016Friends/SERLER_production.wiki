@@ -8,6 +8,12 @@ Make new branch, BasicSearch under Sprint1 branch
     git checkout Sprint1
     git checkout -b BasicSearch Sprint1
 
+### Check Status and Update files to Branch github
+    git status
+    git add path/filename path/filename
+    git commit -m "Ininital update"
+    git push origin branchname 
+
 ### Remove files in modified list
 If you do not want to update file to github,
 ```
