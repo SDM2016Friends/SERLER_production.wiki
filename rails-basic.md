@@ -1,3 +1,18 @@
+### How to run rails on Cloud 9
+```
+rails server -b 0.0.0.0 -p 8080
+```
+
+### Address of Cloud 9 in Browser
+http://workspacename.username.c9users.io
+```
+https://sw_agile.chandleryang1.c9users.io/
+```
+
+### Show all route path
+```
+rake routes
+```
 ### form_for
 
 ```
