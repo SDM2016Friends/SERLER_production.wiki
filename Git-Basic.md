@@ -31,3 +31,7 @@ new file:   screen2.PNG
 do not want update DS_Store
 
 `git reset HEAD ../.DS_Store`
+
+
+### Referecne Cite
+https://www.atlassian.com/git/tutorials/what-is-version-control
