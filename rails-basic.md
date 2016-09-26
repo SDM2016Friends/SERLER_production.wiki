@@ -13,6 +13,10 @@ https://sw_agile.chandleryang1.c9users.io/
 ```
 rake routes
 ```
+### Insert data into Database
+```
+rake db:seed RAILS_ENV=production
+```
 ### form_for
 
 ```
